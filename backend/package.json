@@ -1,0 +1,33 @@
+{
+  "name": "ai-moderation-platform-backend",
+  "version": "1.0.0",
+  "description": "AI-Powered Live Content Moderation Platform Backend",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [
+    "moderation",
+    "ai",
+    "content-moderation",
+    "real-time"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "apollo-server-express": "^3.12.0",
+    "graphql": "^16.6.0",
+    "graphql-subscriptions": "^2.0.0",
+    "socket.io": "^4.6.1",
+    "mongoose": "^7.0.3",
+    "amqplib": "^0.10.3",
+    "axios": "^1.4.0",
+    "dotenv": "^16.0.3",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
